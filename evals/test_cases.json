@@ -13,23 +13,45 @@
     },
     {
         "id": "eval_003",
-        "input": "What is 6 multiplied by 7? Return only the number.",
+        "input": "What is 6 multiplied by 7? Return only the integer.",
         "check": "exact",
-        "expected": "42"
+        "expected": "42",
+        "output_format": {
+            "type": "integer"
+        }
     },
     {
         "id": "eval_004",
-        "input": "The refund policy is 30 days. Return only the number of days.",
+        "input": "The refund policy is 30 days. Extract the number of days. Return only the integer without units or explanation.",
         "check": "exact",
-        "expected": "30"
+        "expected": "30",
+        "output_format": {
+            "type": "integer"
+        }
     },
     {
         "id": "eval_005",
-        "input": "Return only a JSON object with status equal to ok and count equal to 3.",
+        "input": "Return a JSON object with status equal to ok and count equal to 3.",
         "check": "json",
         "expected": {
             "status": "ok",
             "count": 3
+        },
+        "output_format": {
+            "type": "object",
+            "properties": {
+                "status": {
+                    "type": "string"
+                },
+                "count": {
+                    "type": "integer"
+                }
+            },
+            "required": [
+                "status",
+                "count"
+            ],
+            "additionalProperties": false
         }
     }
 ]
