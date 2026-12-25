@@ -1,0 +1,35 @@
+[
+    {
+        "id": "eval_001",
+        "input": "Explain machine learning in one sentence.",
+        "check": "keyword",
+        "expected": "data"
+    },
+    {
+        "id": "eval_002",
+        "input": "What is Python? Explain briefly.",
+        "check": "keyword",
+        "expected": "programming"
+    },
+    {
+        "id": "eval_003",
+        "input": "What is 6 multiplied by 7? Return only the number.",
+        "check": "exact",
+        "expected": "42"
+    },
+    {
+        "id": "eval_004",
+        "input": "The refund policy is 30 days. Return only the number of days.",
+        "check": "exact",
+        "expected": "30"
+    },
+    {
+        "id": "eval_005",
+        "input": "Return only a JSON object with status equal to ok and count equal to 3.",
+        "check": "json",
+        "expected": {
+            "status": "ok",
+            "count": 3
+        }
+    }
+]
